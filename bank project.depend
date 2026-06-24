@@ -1,0 +1,72 @@
+# depslib dependency file v1.0
+1782202748 source:c:\users\nadine\desktop\programming\bank project\bank_system.c
+	<string.h>
+	<ctype.h>
+	<stdio.h>
+	<stdlib.h>
+	"structs.h"
+	"global.h"
+	"save.h"
+	"validation.h"
+	<windows.h>
+	<time.h>
+	"transactions.h"
+
+1782202736 c:\users\nadine\desktop\programming\bank project\structs.h
+
+1782202748 c:\users\nadine\desktop\programming\bank project\global.h
+
+1782202736 c:\users\nadine\desktop\programming\bank project\save.h
+	"structs.h"
+
+1782202736 c:\users\nadine\desktop\programming\bank project\validation.h
+
+1782202736 c:\users\nadine\desktop\programming\bank project\transactions.h
+	"structs.h"
+
+1782202748 source:c:\users\nadine\desktop\programming\bank project\global.c
+	"global.h"
+
+1782202915 source:c:\users\nadine\desktop\programming\bank project\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<ctype.h>
+	<windows.h>
+	"validation.h"
+	"global.h"
+	"transactions.h"
+	"save.h"
+	"structs.h"
+	"bank_system.h"
+
+1782202748 c:\users\nadine\desktop\programming\bank project\bank_system.h
+	"structs.h"
+
+1782202736 source:c:\users\nadine\desktop\programming\bank project\save.c
+	<string.h>
+	<ctype.h>
+	<stdio.h>
+	<stdlib.h>
+	"save.h"
+	"structs.h"
+	"global.h"
+
+1782202736 source:c:\users\nadine\desktop\programming\bank project\transactions.c
+	<ctype.h>
+	<string.h>
+	<stdio.h>
+	<stdlib.h>
+	"transactions.h"
+	"structs.h"
+	"global.h"
+	"save.h"
+	<time.h>
+
+1782202736 source:c:\users\nadine\desktop\programming\bank project\validation.c
+	<ctype.h>
+	<string.h>
+	<stdio.h>
+	<stdlib.h>
+	"validation.h"
+
